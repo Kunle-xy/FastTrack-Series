@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.env
+logs/
+airflow.cfg
+airflow.db*
+simple_auth_manager_passwords*
+cache/
+cache_admin/
+.ipynb_checkpoints/

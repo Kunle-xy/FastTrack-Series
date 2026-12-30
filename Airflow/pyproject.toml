@@ -1,0 +1,31 @@
+[project]
+name = "data-engineering"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.1.2",
+    "psycopg-binary>=3.3.9",
+    "pyarrow>=26.0.1",
+    "sqlalchemy>=2.1.10",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+data-engineering = "data_engineering:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+    "pgcli>=4.7.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "airflow_course",
+]
