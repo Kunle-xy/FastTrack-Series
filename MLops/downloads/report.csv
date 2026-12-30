@@ -1,0 +1,12 @@
+,data_type,missing_count,missing_percentage,unique_values
+pickup_datetime,datetime64[us],0,0.0,77241
+vendor_id,float64,6549,6.549,2
+pickup_location_id,int64,0,0.0,241
+dropoff_location_id,int64,0,0.0,258
+passenger_count,float64,6549,6.549,8
+pickup_hour,int64,0,0.0,24
+pickup_day_of_week,int64,0,0.0,6
+pickup_month,int64,0,0.0,2
+is_weekend,int64,0,0.0,2
+is_rush_hour,int64,0,0.0,2
+trip_duration_minutes,float64,0,0.0,3405

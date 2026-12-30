@@ -1,0 +1,27 @@
+source:
+
+  schema: public
+
+  table: yellow_taxi_data
+
+extraction:
+
+  start_date: "2008-12-31"
+
+  end_date: "2021-02-22"
+
+  max_records: 100000
+
+storage:
+
+  output_path: data/raw/taxi_training_data.parquet
+
+  compression: snappy
+
+split:
+
+  train_ratio: 0.70
+
+  validation_ratio: 0.15
+
+  test_ratio: 0.15
